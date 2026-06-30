@@ -1,0 +1,16 @@
+Student Folder Creation Log
+Timestamp: Tue Jun 30 21:27:04 +08 2026
+====================================
+Created: /home/adam/linux_assignment/student_submissions/group_1/2026131023
+Created: /home/adam/linux_assignment/student_submissions/group_2/2026112795
+Created: /home/adam/linux_assignment/student_submissions/group_3/2026124237
+Created: /home/adam/linux_assignment/student_submissions/group_4/2026112741
+Skipped malformed line: BADLINE,,
+Created: /home/adam/linux_assignment/student_submissions/Group_2/20261234
+Created: /home/adam/linux_assignment/student_submissions/Group_3/2026473
+Skipped malformed line: ,Group 4,No Matric
+Skipped malformed line: 202683749,,No Group
+SUMMARY
+Total student processed: 6
+Skipped lines: 4
+Log file saved to: /home/adam/linux_assignment/logs/folder_creation.log

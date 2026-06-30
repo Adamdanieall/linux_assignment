@@ -1,0 +1,6 @@
+    PID USER     COMMAND         %CPU %MEM
+   1562 adam     ps               210  0.2
+   1563 adam     head            22.2  0.0
+   1564 adam     tee             12.5  0.0
+    107 root     systemd-udevd    0.3  0.3
+    140 systemd+ systemd-timesyn  0.3  0.4

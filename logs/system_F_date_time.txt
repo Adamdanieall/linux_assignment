@@ -1,0 +1,11 @@
+***** CURRENT DATE AND TIME IN MULTIPLE FORMATS *****
+Default format:
+Tue Jun 30 02:03:32 +08 2026
+YYYY-MM-DD format:
+2026-06-30
+DD/MM/YYYY with time:
+30/06/2026 02:03:32
+Full readable format:
+Tuesday, June 30, 2026 02:03:32 AM +08
+UTC format:
+Mon Jun 29 18:03:32 UTC 2026
